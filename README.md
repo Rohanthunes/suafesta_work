@@ -32,15 +32,6 @@ npm run preview
 
 O Vite gera os arquivos finais na pasta `dist/`.
 
-## Publicar na Vercel
-
-1. Envie o conteúdo deste projeto para um repositório GitHub.
-2. Importe o repositório em https://vercel.com/.
-3. Configure o framework como **Vite**.
-4. Build Command: `npm run build`.
-5. Output Directory: `dist`.
-6. Faça o deploy e teste o endereço público em outro dispositivo.
-
 ## Limitações importantes
 
 - O `localStorage` é específico do navegador, dispositivo e domínio. Os dados não são sincronizados entre dispositivos nem compartilhados entre usuários.
