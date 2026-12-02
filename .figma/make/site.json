@@ -1,0 +1,10 @@
+{
+  "description": "Easily organize parties and events with a user-friendly app that allows you to create events, manage guests, track tasks, and budget effectively.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
