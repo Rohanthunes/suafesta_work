@@ -1,4 +1,4 @@
-# SuaFesta 1.0 — versão escolar
+# SuaFesta 1.0
 
 Aplicativo acadêmico de organização de festas e eventos, desenvolvido com React, TypeScript e Vite.
 
